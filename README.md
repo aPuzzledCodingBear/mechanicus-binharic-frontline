@@ -27,6 +27,11 @@ Warhammer 40,000 只作为极端压力测试环境：万年时间尺度、严重
 
 关键词：`Warhammer 40K`、`Adeptus Mechanicus`、`Mechanicus`、`Binharic`、`Machine Spirit`、`Titan`、`Forge World`、`Dark Mechanicum`、`STC`。
 
+第一次来？从面向设定读者的
+[《战锤机械教与二进制机语导览》](docs/战锤机械教与二进制机语导览.md)
+开始；它解释 Tech-Priest、Omnissiah、Noosphere、机器灵和 Binharic
+如何进入本项目的模型。
+
 ## 当前正在使用的模型：v0.1
 
 ### 实体状态
@@ -293,6 +298,11 @@ The project has two components:
 - **Binharic Semantic Protocol (BSP):** encodes an actor's intent as a state-change request that a target entity can evaluate. It is a semantic negotiation protocol, not a word-for-word natural-language translator.
 
 Keywords: `Warhammer 40K`, `Adeptus Mechanicus`, `Mechanicus`, `Binharic`, `Machine Spirit`, `Titan`, `Forge World`, `Dark Mechanicum`, `STC`.
+
+New here? Start with
+[Warhammer 40K, Adeptus Mechanicus, and Binharic: A Reader's Guide](docs/warhammer-40k-mechanicus-binharic-guide.md),
+which connects Tech-Priests, the Omnissiah, the Noosphere, Machine Spirits,
+and Binharic to the research model.
 
 ## Active Model: v0.1
 

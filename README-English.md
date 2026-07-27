@@ -23,6 +23,11 @@ The project has two components:
 
 Keywords: `Warhammer 40K`, `Adeptus Mechanicus`, `Mechanicus`, `Binharic`, `Machine Spirit`, `Titan`, `Forge World`, `Dark Mechanicum`, `STC`.
 
+New here? Start with
+[Warhammer 40K, Adeptus Mechanicus, and Binharic: A Reader's Guide](docs/warhammer-40k-mechanicus-binharic-guide.md),
+which connects Tech-Priests, the Omnissiah, the Noosphere, Machine Spirits,
+and Binharic to the research model.
+
 ## Active Model: v0.1
 
 ### Entity State
