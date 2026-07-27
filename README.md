@@ -1,6 +1,6 @@
 # Legacy Polity Model & Binharic Semantic Protocol
 
-[中文](#中文说明) · [English section](#english) · [English-only documentation](README.en.md)
+[中文](#中文说明) · [English section](#english) · [English-only documentation](README-English.md)
 
 ---
 
@@ -85,7 +85,7 @@ continuity =
 - `COLLAPSE`
 - `ONTOLOGY_SHIFT`
 
-规则和阈值见 [`model/state-machine.md`](model/state-machine.md) 与 [`model/transition-rules.md`](model/transition-rules.md)。
+规则和阈值见 [`model/状态机.md`](model/状态机.md) 与 [`model/迁移规则.md`](model/迁移规则.md)。
 
 ## 当前翻译器
 
@@ -249,8 +249,8 @@ examples/      可运行 JSON 场景
 simulations/   身份漂移、信念反馈和身份替换实验
 ```
 
-完整文档索引见 [`docs/README.md`](docs/README.md)，纯英文文档入口见
-[`docs/README.en.md`](docs/README.en.md)。
+完整中文文档索引见 [`docs/文档索引.md`](docs/文档索引.md)，纯英文文档入口见
+[`docs/documentation-index.md`](docs/documentation-index.md)。
 
 ## 研究边界
 
@@ -510,7 +510,7 @@ examples/      Executable JSON scenarios
 simulations/   Identity drift, belief feedback, and replacement experiments
 ```
 
-See [`docs/README.en.md`](docs/README.en.md) for the complete English
+See [`docs/documentation-index.md`](docs/documentation-index.md) for the complete English
 documentation index.
 
 ## Research Boundaries

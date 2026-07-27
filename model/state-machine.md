@@ -1,8 +1,6 @@
 # State Machine
 
-[English](state-machine.en.md)
-
-## 生命周期状态
+## Lifecycle States
 
 ```text
 DORMANT → ACTIVE → STRESSED → ADAPTING
@@ -12,22 +10,22 @@ DORMANT → ACTIVE → STRESSED → ADAPTING
                     └→ COLLAPSED
 ```
 
-`DIVERGENT_SUCCESSOR` 是一种转化分类，不等同于失败状态。它通常由长期关系隔离、稳定内部连续性与显著语义分化共同产生。
+`DIVERGENT_SUCCESSOR` is a transition classification, not a failure state. It normally results from long-term relationship isolation combined with stable internal continuity and substantial semantic divergence.
 
-## 转化分类
+## Transition Classifications
 
-- `MAINTAIN`：连续性基本保持。
-- `ADAPT`：改变实践但保留核心身份。
-- `DIVERGENT_SUCCESSOR`：保留谱系，自成继承实体。
-- `SCHISM`：身份网络分裂。
-- `MERGE`：多个实体形成新身份。
-- `IDENTITY_REPLACEMENT`：原身份连续性被另一身份占据。
-- `COLLAPSE`：维持行动与身份的能力失效。
-- `ONTOLOGY_SHIFT`：存在论或因果模型发生显式变化。
+- `MAINTAIN`: continuity remains substantially intact.
+- `ADAPT`: practices change while core identity remains.
+- `DIVERGENT_SUCCESSOR`: lineage is retained while an independent successor identity forms.
+- `SCHISM`: the identity network splits.
+- `MERGE`: multiple entities form a new identity.
+- `IDENTITY_REPLACEMENT`: another identity occupies the continuity structure.
+- `COLLAPSE`: the capacity to act and maintain identity fails.
+- `ONTOLOGY_SHIFT`: the accepted model of existence or causality changes explicitly.
 
-## 连续性分数
+## Continuity Score
 
-参考实现计算：
+The reference implementation calculates:
 
 ```text
 continuity =
@@ -38,4 +36,4 @@ continuity =
 + 0.10 × security
 ```
 
-权重是 v0.1 假设，必须通过后续案例和敏感性分析校准。
+These weights are v0.1 hypotheses and must be calibrated through cases and sensitivity analysis.
