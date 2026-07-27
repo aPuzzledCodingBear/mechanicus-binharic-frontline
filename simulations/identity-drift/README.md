@@ -1,5 +1,7 @@
 # Identity Drift Simulation
 
+[English](README.en.md)
+
 计划扫描 `memory_loss`、`identity_pressure` 与关系支持，观察实体从 `MAINTAIN` 经过 `ADAPT` 到 `SCHISM`、`IDENTITY_REPLACEMENT` 或 `COLLAPSE` 的边界。
 
 最低实验要求：

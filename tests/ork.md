@@ -1,5 +1,7 @@
 # Case: Ork Technology
 
+[English](ork.en.md)
+
 ## 假设
 
 技术连续性不必依赖文本化知识库，也可能由种族记忆、重复实践和群体共振维持。

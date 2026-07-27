@@ -1,5 +1,7 @@
 # Belief Feedback Simulation
 
+[English](README.en.md)
+
 研究安全冲击如何通过信念强化缓冲或加剧身份变化。
 
 v0.1 使用：

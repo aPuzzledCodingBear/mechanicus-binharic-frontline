@@ -1,6 +1,6 @@
 # Legacy Polity Model & Binharic Semantic Protocol
 
-[中文](#中文说明) · [English](#english)
+[中文](#中文说明) · [English section](#english) · [English-only documentation](README.en.md)
 
 ---
 
@@ -248,6 +248,9 @@ tests/         案例规范与自动化测试
 examples/      可运行 JSON 场景
 simulations/   身份漂移、信念反馈和身份替换实验
 ```
+
+完整文档索引见 [`docs/README.md`](docs/README.md)，纯英文文档入口见
+[`docs/README.en.md`](docs/README.en.md)。
 
 ## 研究边界
 
@@ -506,6 +509,9 @@ tests/         Case specifications and automated tests
 examples/      Executable JSON scenarios
 simulations/   Identity drift, belief feedback, and replacement experiments
 ```
+
+See [`docs/README.en.md`](docs/README.en.md) for the complete English
+documentation index.
 
 ## Research Boundaries
 

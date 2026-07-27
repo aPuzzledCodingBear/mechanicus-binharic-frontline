@@ -1,5 +1,7 @@
 # Semantic Diplomacy Engine
 
+[English](semantic-engine.en.md)
+
 ## 目标
 
 输入是行动者的状态变化意图，输出是目标实体对该请求的可解释决策。

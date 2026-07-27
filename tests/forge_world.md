@@ -1,5 +1,7 @@
 # Case: Lost Forge World
 
+[English](forge_world.en.md)
+
 ## 假设
 
 长期隔离可产生谱系连续但政治和语义独立的继承实体。

@@ -1,5 +1,7 @@
 # State Machine
 
+[English](state-machine.en.md)
+
 ## 生命周期状态
 
 ```text

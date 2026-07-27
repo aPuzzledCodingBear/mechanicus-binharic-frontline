@@ -1,5 +1,7 @@
 # Entity Model
 
+[English](entity.en.md)
+
 ## 状态
 
 实体由稳定标识、叙事字段、归一化连续变量和关系网络构成。

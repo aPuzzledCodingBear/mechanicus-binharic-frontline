@@ -1,5 +1,7 @@
 # Binharic Semantic Protocol
 
+[English](binharic-protocol.en.md)
+
 BSP 是规范化的跨实体状态变化信封，不是某种虚构语言的逐字实现。
 
 ## 消息结构

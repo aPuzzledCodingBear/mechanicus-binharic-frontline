@@ -1,5 +1,7 @@
 # Corruption / Identity Replacement Simulation
 
+[English](README.en.md)
+
 “腐化”在本实验中不是单一变量，而被拆分为：
 
 - 外部压力；

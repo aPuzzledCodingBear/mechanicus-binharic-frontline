@@ -1,5 +1,7 @@
 # Case: Titan Awakening
 
+[English](titan.en.md)
+
 ## 假设
 
 唤醒不是单纯权限验证，而是身份、关系与目的连续性的恢复。

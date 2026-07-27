@@ -1,5 +1,7 @@
 # Case: Chaos / Dark Mechanicum
 
+[English](chaos.en.md)
+
 ## 区分
 
 - `SCHISM`：关系与制度身份分裂，旧身份仍可辨认。

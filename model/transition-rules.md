@@ -1,5 +1,7 @@
 # Transition Rules
 
+[English](transition-rules.en.md)
+
 ## 输入事件
 
 事件包含：

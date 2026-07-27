@@ -1,5 +1,7 @@
 # Warhammer 40,000 压力测试
 
+[English](warhammer-validation.en.md)
+
 这些案例是概念压力测试，不声称提供完整的设定学考据。
 
 | 场景 | 模型问题 | 预期转化 | 关键变量 |
