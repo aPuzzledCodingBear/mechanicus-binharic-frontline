@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "legacy-polity-model"
 version = "0.1.0"
-description = "A framework for identity continuity and semantic negotiation in long-lived autonomous systems."
+description = "Mechanicus-inspired research on Binharic, machine spirits, and long-lived autonomous systems."
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = []

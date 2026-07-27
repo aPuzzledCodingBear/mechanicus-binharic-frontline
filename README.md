@@ -1,4 +1,6 @@
-# Legacy Polity Model & Binharic Semantic Protocol
+# Mechanicus Binharic Frontline
+
+> **Machine Spirits, Forge Worlds, and Protocols for Ten-Thousand-Year Civilizations**
 
 [中文](#中文说明) · [English section](#english) · [English-only documentation](README-English.md)
 
@@ -12,6 +14,8 @@
 
 ## 项目定位
 
+从 Warhammer 40,000 中机械教（Adeptus Mechanicus）的 **Binharic、机器灵、泰坦、铸造世界、STC 与黑暗机械教** 出发，研究机器、组织和文明如何跨越万年保持身份、协商语义，并抵抗分裂与腐化。
+
 本项目研究长期自治实体如何保持身份连续性、建立共同语义、接受或拒绝外部影响，并在压力下发生适应、分裂、融合、身份替换或崩解。
 
 Warhammer 40,000 只作为极端压力测试环境：万年时间尺度、严重信息损失、文明碎片化、技术—宗教融合和多重本体论并存。项目目标是建立可检验的 **Long-lived Autonomous System Evolution Framework**，而不是复现 40K 设定。
@@ -20,6 +24,8 @@ Warhammer 40,000 只作为极端压力测试环境：万年时间尺度、严重
 
 - **Legacy Polity Model (LPM)**：描述长期实体的状态、连续性和演化。
 - **Binharic Semantic Protocol (BSP)**：把行动者意图编码为目标实体可以评估的状态变化请求。它是语义协商协议，不是自然语言逐词翻译器。
+
+关键词：`Warhammer 40K`、`Adeptus Mechanicus`、`Mechanicus`、`Binharic`、`Machine Spirit`、`Titan`、`Forge World`、`Dark Mechanicum`、`STC`。
 
 ## 当前正在使用的模型：v0.1
 
@@ -267,11 +273,15 @@ simulations/   身份漂移、信念反馈和身份替换实验
 
 # English
 
+> **Machine Spirits, Forge Worlds, and Protocols for Ten-Thousand-Year Civilizations**
+
 ## Provenance
 
 This repository was **scaffolded and implemented by OpenAI Codex** under human guidance. The research direction, conceptual rules, and acceptance goals were provided by a human. The repository does not record the guide's name, email address, account name, or other personal identifying information.
 
 ## Project Scope
+
+Starting from the **Adeptus Mechanicus, Binharic, Machine Spirits, Titans, Forge Worlds, STCs, and the Dark Mechanicum** of Warhammer 40,000, this project asks how machines, organizations, and civilizations preserve identity, negotiate meaning, and resist schism or corruption across ten thousand years.
 
 This project studies how a long-lived autonomous entity preserves identity continuity, establishes shared meaning, accepts or rejects external influence, and adapts, splits, merges, undergoes identity replacement, or collapses under pressure.
 
@@ -281,6 +291,8 @@ The project has two components:
 
 - **Legacy Polity Model (LPM):** represents the state, continuity, and evolution of long-lived entities.
 - **Binharic Semantic Protocol (BSP):** encodes an actor's intent as a state-change request that a target entity can evaluate. It is a semantic negotiation protocol, not a word-for-word natural-language translator.
+
+Keywords: `Warhammer 40K`, `Adeptus Mechanicus`, `Mechanicus`, `Binharic`, `Machine Spirit`, `Titan`, `Forge World`, `Dark Mechanicum`, `STC`.
 
 ## Active Model: v0.1
 
