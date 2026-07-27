@@ -1,0 +1,42 @@
+{
+  "name": "Titan awakening as identity restoration",
+  "entity": {
+    "entity_id": "titan-aurora",
+    "name": "Aurora Invicta",
+    "origin": "Legio Aurora",
+    "traditions": ["awakening litany", "crew communion"],
+    "memories": ["oath of the eastern gate", "defense of helios"],
+    "identity_claims": ["legio engine", "guardian of helios"],
+    "purposes": ["defense"],
+    "ontology": "mechanicus-sacral",
+    "relationships": {
+      "techmarine-vale": 0.7
+    },
+    "memory_continuity": 0.82,
+    "identity_coherence": 0.88,
+    "purpose_alignment": 0.9,
+    "power": 0.72,
+    "security": 0.55,
+    "belief_strength": 0.74,
+    "agency": 3,
+    "lifecycle": "dormant"
+  },
+  "request": {
+    "actor_id": "techmarine-vale",
+    "actor_origin": "Mars-trained, chapter-affiliated",
+    "identity_claims": ["guardian of helios", "bearer of ancient oath"],
+    "relationship_claim": "recognized keeper",
+    "object": "titan-aurora",
+    "current_state": "dormant",
+    "target_state": "combat-ready",
+    "intent": "restore ordained function",
+    "purpose": "defense",
+    "memory_claims": ["oath of the eastern gate"],
+    "tradition_claims": ["awakening litany"],
+    "security_effect": 0.8,
+    "actor_power": 0.65,
+    "ontology": "mechanicus-sacral",
+    "ritual_offered": true,
+    "restoration_offered": true
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Lost Forge World under renewed contact",
+  "entity": {
+    "entity_id": "forge-erebus",
+    "name": "Forge Erebus",
+    "origin": "Martian expeditionary charter",
+    "traditions": ["local maintenance canon", "founding compact"],
+    "memories": ["departure from Mars", "three centuries of isolation"],
+    "identity_claims": ["keeper of the charter", "successor forge"],
+    "purposes": ["preserve industrial continuity"],
+    "ontology": "mechanicus-sacral",
+    "relationships": {
+      "mars-delegation": -0.5
+    },
+    "memory_continuity": 0.83,
+    "identity_coherence": 0.81,
+    "purpose_alignment": 0.78,
+    "power": 0.66,
+    "security": 0.51,
+    "belief_strength": 0.7,
+    "agency": 4
+  },
+  "event": {
+    "kind": "renewed contact and doctrinal pressure",
+    "intensity": 0.62,
+    "memory_loss": 0.02,
+    "identity_pressure": 0.05,
+    "security_shock": 0.12,
+    "relationship_target": "mars-delegation",
+    "relationship_delta": -0.25
+  }
+}
