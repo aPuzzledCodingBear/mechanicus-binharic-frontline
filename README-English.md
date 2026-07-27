@@ -1,4 +1,6 @@
-# Legacy Polity Model & Binharic Semantic Protocol
+# Mechanicus Binharic Frontline
+
+> **Machine Spirits, Forge Worlds, and Protocols for Ten-Thousand-Year Civilizations**
 
 [Bilingual README](README.md) · [English documentation index](docs/documentation-index.md)
 
@@ -8,6 +10,8 @@ This repository was **scaffolded and implemented by OpenAI Codex** under human g
 
 ## Project Scope
 
+Starting from the **Adeptus Mechanicus, Binharic, Machine Spirits, Titans, Forge Worlds, STCs, and the Dark Mechanicum** of Warhammer 40,000, this project asks how machines, organizations, and civilizations preserve identity, negotiate meaning, and resist schism or corruption across ten thousand years.
+
 This project studies how a long-lived autonomous entity preserves identity continuity, establishes shared meaning, accepts or rejects external influence, and adapts, splits, merges, undergoes identity replacement, or collapses under pressure.
 
 Warhammer 40,000 is used only as an extreme stress-test environment: millennial time scales, severe information loss, fragmented civilizations, fused technical and religious systems, and competing ontologies. The goal is a testable **Long-lived Autonomous System Evolution Framework**, not a reproduction of the 40K setting.
@@ -16,6 +20,13 @@ The project has two components:
 
 - **Legacy Polity Model (LPM):** represents the state, continuity, and evolution of long-lived entities.
 - **Binharic Semantic Protocol (BSP):** encodes an actor's intent as a state-change request that a target entity can evaluate. It is a semantic negotiation protocol, not a word-for-word natural-language translator.
+
+Keywords: `Warhammer 40K`, `Adeptus Mechanicus`, `Mechanicus`, `Binharic`, `Machine Spirit`, `Titan`, `Forge World`, `Dark Mechanicum`, `STC`.
+
+New here? Start with
+[Warhammer 40K, Adeptus Mechanicus, and Binharic: A Reader's Guide](docs/warhammer-40k-mechanicus-binharic-guide.md),
+which connects Tech-Priests, the Omnissiah, the Noosphere, Machine Spirits,
+and Binharic to the research model.
 
 ## Active Model: v0.1
 

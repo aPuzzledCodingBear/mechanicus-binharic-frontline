@@ -4,6 +4,7 @@
 
 ## Research Background
 
+- [Warhammer 40K, Adeptus Mechanicus, and Binharic: A Reader's Guide](warhammer-40k-mechanicus-binharic-guide.md)
 - [Model Evolution](model-evolution.md)
 - [Warhammer 40,000 Stress Tests](warhammer-stress-tests.md)
 - [Research Roadmap](research-roadmap.md)
