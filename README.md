@@ -159,6 +159,13 @@ semantic_score =
 
 需要 Python 3.9+，核心实现只使用标准库。
 
+### 0. 先看 Demo
+
+- **静态 demo：** 直接在浏览器打开 [`demo/index.html`](demo/index.html)，无需安装或启动服务。
+- **Runnable demo：** 在仓库根目录运行 `python3 demo/run_demo.py`，会执行两个真实场景并输出易读摘要。
+
+更多说明见 [`demo/README.md`](demo/README.md)。
+
 ### 1. 直接使用 Python API
 
 ```python
@@ -258,6 +265,7 @@ src/           Python 参考实现
 tests/         案例规范与自动化测试
 examples/      可运行 JSON 场景
 simulations/   身份漂移、信念反馈和身份替换实验
+demo/          无依赖静态预览和一键可运行演示
 ```
 
 完整中文文档索引见 [`docs/文档索引.md`](docs/文档索引.md)，纯英文文档入口见
@@ -431,6 +439,13 @@ The request `object` must match the target entity ID. A mismatch raises `Transla
 
 Python 3.9+ is required. The core implementation uses only the standard library.
 
+### 0. Start with the demos
+
+- **Static demo:** open [`demo/index.html`](demo/index.html) directly in a browser; no install or server is required.
+- **Runnable demo:** run `python3 demo/run_demo.py` from the repository root to execute both real showcase scenarios with a readable summary.
+
+See [`demo/README.md`](demo/README.md) for the short demo guide.
+
 ### 1. Python API
 
 ```python
@@ -530,6 +545,7 @@ src/           Python reference implementation
 tests/         Case specifications and automated tests
 examples/      Executable JSON scenarios
 simulations/   Identity drift, belief feedback, and replacement experiments
+demo/          Dependency-free static preview and one-command live showcase
 ```
 
 See [`docs/documentation-index.md`](docs/documentation-index.md) for the complete English
