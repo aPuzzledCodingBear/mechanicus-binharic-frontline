@@ -142,6 +142,13 @@ The signed BSP message carries identity, relationship, state-change, context, co
 
 Python 3.9+ is required. The core implementation uses only the standard library.
 
+### 0. Start with the demos
+
+- **Static demo:** open [`demo/index.html`](demo/index.html) directly in a browser; no install or server is required.
+- **Runnable demo:** run `python3 demo/run_demo.py` from the repository root to execute both real showcase scenarios with a readable summary.
+
+See [`demo/README.md`](demo/README.md) for the short demo guide.
+
 ```python
 from legacy_polity_model import (
     AgencyLevel,
@@ -238,6 +245,7 @@ src/           Python reference implementation
 tests/         Case specifications and automated tests
 examples/      Executable JSON scenarios
 simulations/   Identity drift, belief feedback, and replacement experiments
+demo/          Dependency-free static preview and one-command live showcase
 ```
 
 ## Research Boundaries
