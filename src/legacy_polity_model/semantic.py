@@ -83,6 +83,9 @@ class SemanticDiplomacyEngine:
         elif target.memory_continuity < 0.35 and not request.restoration_offered:
             decision = Decision.REQUIRE_RESTORATION
             conditions.append("restore or reconstruct the target's memory chain")
+        elif frame.identity_recognition < 0.2 and frame.relationship < 0.25:
+            decision = Decision.REJECT
+            reasons.append("strong negative relationship history and insufficient recognition")
         elif frame.identity_recognition < 0.2 and frame.relationship < 0.55:
             decision = Decision.REQUIRE_RECOGNITION
             conditions.append("establish an identity or historical relationship claim")
